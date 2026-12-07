@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.10
+
+- The package ships 3 Try it templates, `week-review`, `launch-plan`, `sales-drop`, each in English with its Chinese in `comchatx.prompts`.
+
 ## 0.1.9
 
 - The tile's mark on the Plugins page is the signed drawing.

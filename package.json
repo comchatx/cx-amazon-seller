@@ -1,6 +1,6 @@
 {
   "name": "cx-amazon-seller",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "description": "Tells cx you sell on Amazon and come to it for your store.",
   "license": "MIT",
   "author": "ComChatX",
@@ -20,7 +20,18 @@
       ]
     },
     "section": "extensions",
-    "order": 60
+    "order": 60,
+    "prompts": {
+      "week-review": {
+        "zh": "把我亚马逊店铺这一周过一遍，告诉我最值得花时间的三件事"
+      },
+      "launch-plan": {
+        "zh": "为【商品】做亚马逊上架计划：价格、关键词、图片和第一个月的广告"
+      },
+      "sales-drop": {
+        "zh": "查出【ASIN】这个月为什么比上个月卖得少，先改哪里"
+      }
+    }
   },
   "homepage": "https://github.com/comchatx/cx-amazon-seller#readme",
   "repository": {
@@ -35,10 +46,14 @@
   "pi": {
     "extensions": [
       "./dist/extensions"
+    ],
+    "prompts": [
+      "./prompts"
     ]
   },
   "files": [
     "dist",
+    "prompts",
     "README.zh-CN.md"
   ],
   "scripts": {
