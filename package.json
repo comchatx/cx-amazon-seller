@@ -1,6 +1,6 @@
 {
   "name": "cx-amazon-seller",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "description": "Tells cx you sell on Amazon and come to it for your store.",
   "license": "MIT",
   "author": "ComChatX",
@@ -42,7 +42,6 @@
   "keywords": [
     "pi-package"
   ],
-  "type": "module",
   "pi": {
     "extensions": [
       "./dist/extensions"
