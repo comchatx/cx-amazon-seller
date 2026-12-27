@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.11
+
+- `/reload` runs a newer version's code. pi kept the old one until it was started again.
+
 ## 0.1.10
 
 - The package ships 3 Try it templates, `week-review`, `launch-plan`, `sales-drop`, each in English with its Chinese in `comchatx.prompts`.
